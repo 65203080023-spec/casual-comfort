@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CASUAL COMFORT | Simple Style, Every Day</title>
+    <!-- Google Fonts: Playfair Display & Prompt -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#home" class="brand-logo">
+                <img src="images/logo.png" alt="CASUAL COMFORT Logo">
+                <span>CASUAL COMFORT</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li>
+                        <a href="#home" class="nav-link active">
+                            <img src="images/icon-01.png" alt="หน้าหลัก" class="nav-icon">
+                            <span>หน้าหลัก</span>
+                        </a>
+                    </li>
+                    <li><a href="#features" class="nav-link">จุดเด่น</a></li>
+                    <li><a href="#products" class="nav-link">สินค้า</a></li>
+                    <li><a href="#promotion" class="nav-link">โปรโมชั่น</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn" id="search-btn" aria-label="ค้นหาสินค้า" title="ค้นหาสินค้า">
+                    <img src="images/icon-04.png" alt="ค้นหา">
+                </button>
+                <button class="icon-btn" id="wishlist-btn" aria-label="รายการโปรด" title="รายการโปรด">
+                    <img src="images/icon-05.png" alt="รายการโปรด">
+                    <span class="badge" id="wishlist-count">0</span>
+                </button>
+                <button class="icon-btn" id="account-btn" aria-label="บัญชีผู้ใช้" title="บัญชีผู้ใช้">
+                    <img src="images/icon-02.png" alt="บัญชีผู้ใช้">
+                </button>
+                <button class="icon-btn" id="cart-btn" aria-label="ตะกร้าสินค้า" title="ตะกร้าสินค้า">
+                    <img src="images/icon-03.png" alt="ตะกร้าสินค้า">
+                    <span class="badge" id="cart-count">0</span>
+                </button>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="เปิดเมนู">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Search Bar Drawer -->
+        <div class="search-bar" id="search-bar">
+            <div class="container search-container">
+                <input type="text" id="search-input" placeholder="ค้นหาเสื้อผ้ามินิมอล เช่น Relax Fit Shirt, Basic Tee...">
+                <button type="button" id="search-submit" class="btn btn-primary btn-sm">ค้นหา</button>
+                <button type="button" id="search-close" class="close-search">&times;</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ================= HERO SECTION ================= -->
+        <section class="hero" id="home">
+            <div class="hero-wrapper">
+                <div class="hero-image-box">
+                    <img src="images/banner.jpg" alt="CASUAL COMFORT Simple Style, Every Day">
+                </div>
+                <div class="container hero-overlay-content">
+                    <div class="hero-card">
+                        <span class="hero-tag">CASUAL COMFORT</span>
+                        <h1 class="hero-title">Simple Style, Every Day</h1>
+                        <p class="hero-subtitle">เรียบง่ายในทุกวัน สไตล์ที่ใช่สำหรับคุณ</p>
+                        <p class="hero-desc">คอลเลกชันใหม่ เสื้อผ้าสไตล์แคชชวลมินิมอล ใส่สบายได้ทุกวัน แมตช์ได้ทั้งวันเรียน วันทำงาน และวันพักผ่อน</p>
+                        <div class="hero-cta">
+                            <a href="#products" class="btn btn-primary">SHOP NOW &rarr;</a>
+                            <a href="#promotion" class="btn btn-outline">ดูโปรโมชั่น</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= FEATURES SECTION ================= -->
+        <section class="features section-padding" id="features">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">WHY CHOOSE US</span>
+                    <h2 class="section-title">เรียบง่าย ใส่สบาย ในทุกจังหวะชีวิต</h2>
+                    <p class="section-desc">ออกแบบมาเพื่อนักศึกษาและวัยเริ่มทำงาน ที่มองหาความคล่องตัวและดูดีอย่างเป็นธรรมชาติ</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon-wrap">
+                            <img src="images/icon-01.png" alt="ใส่ได้หลายโอกาส">
+                        </div>
+                        <h3>ใส่ได้หลายโอกาส</h3>
+                        <p>ดีไซน์ที่ลงตัวระหว่างความสุภาพและความลำลอง พร้อมลุยทั้งคลาสเรียน ประชุมงาน หรือคาเฟ่วันหยุด</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon-wrap">
+                            <img src="images/icon-05.png" alt="ดีไซน์มินิมอล จับคู่ได้ง่าย">
+                        </div>
+                        <h3>มินิมอล จับคู่ได้ง่าย</h3>
+                        <p>คุมโทนสีเบสิกและแพทเทิร์นสะอาดตา หยิบมา Mix &amp; Match กับกางเกงตัวโปรดได้ทุกวันแบบไม่ต้องคิดเยอะ</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon-wrap">
+                            <img src="images/icon-02.png" alt="สัมผัสนุ่ม ใส่สบายตลอดวัน">
+                        </div>
+                        <h3>สัมผัสนุ่ม ระบายอากาศดี</h3>
+                        <p>คัดสรรเนื้อผ้าคุณภาพเยี่ยม น้ำหนักเบา ไม่ร้อน ไม่อึดอัด เหมาะกับอากาศเมืองไทยและไลฟ์สไตล์คนรุ่นใหม่</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PRODUCTS SECTION ================= -->
+        <section class="products section-padding" id="products">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">NEW COLLECTION</span>
+                    <h2 class="section-title">สินค้าแนะนำ</h2>
+                    <p class="section-desc">ไอเทมชิ้นเบสิกที่ควรมีติดตู้เสื้อผ้า</p>
+                </div>
+
+                <div class="products-grid" id="products-grid">
+                    <!-- Product 01 -->
+                    <article class="product-card" data-id="p01" data-name="Relax Fit Shirt" data-price="450">
+                        <div class="product-img-wrap">
+                            <img src="images/product-01.jpg" alt="Relax Fit Shirt">
+                            <button class="wishlist-toggle" data-id="p01" aria-label="เพิ่มในรายการโปรด">
+                                <img src="images/icon-05.png" alt="ถูกใจ">
+                            </button>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-brand">CASUAL COMFORT</span>
+                            <h3 class="product-name">Relax Fit Shirt</h3>
+                            <p class="product-detail">ทรงหลวมใส่สบาย ดีไซน์เรียบง่าย แมตช์ได้หลายลุค</p>
+                            <div class="product-footer">
+                                <span class="product-price">450 <small>บาท</small></span>
+                                <button class="btn btn-primary btn-add-cart" data-id="p01" data-name="Relax Fit Shirt" data-price="450" data-img="images/product-01.jpg">
+                                    <img src="images/icon-03.png" alt="" class="btn-icon-white"> ใส่ตะกร้า
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 02 -->
+                    <article class="product-card" data-id="p02" data-name="Everyday Basic Tee" data-price="390">
+                        <div class="product-img-wrap">
+                            <img src="images/product-02.jpg" alt="Everyday Basic Tee">
+                            <button class="wishlist-toggle" data-id="p02" aria-label="เพิ่มในรายการโปรด">
+                                <img src="images/icon-05.png" alt="ถูกใจ">
+                            </button>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-brand">CASUAL COMFORT</span>
+                            <h3 class="product-name">Everyday Basic Tee</h3>
+                            <p class="product-detail">เสื้อยืดเบสิก ดีไซน์มินิมอล ใส่ง่าย จับคู่ได้ทุกวัน</p>
+                            <div class="product-footer">
+                                <span class="product-price">390 <small>บาท</small></span>
+                                <button class="btn btn-primary btn-add-cart" data-id="p02" data-name="Everyday Basic Tee" data-price="390" data-img="images/product-02.jpg">
+                                    <img src="images/icon-03.png" alt="" class="btn-icon-white"> ใส่ตะกร้า
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PROMOTION SECTION ================= -->
+        <section class="promotion section-padding" id="promotion">
+            <div class="container">
+                <div class="promo-box">
+                    <div class="promo-image">
+                        <img src="images/promotion.png" alt="โปรโมชั่น ซื้อ 2 ชิ้น ลดทันที 10%">
+                    </div>
+                    <div class="promo-content">
+                        <span class="promo-badge">SPECIAL OFFER</span>
+                        <h2 class="promo-brand">CASUAL COMFORT</h2>
+                        <p class="promo-headline">ซื้อ 2 ชิ้น <strong>ลดทันที 10%</strong> จากยอดรวม</p>
+                        <ul class="promo-conditions">
+                            <li>เมื่อซื้อสินค้า 2 ชิ้นขึ้นไป</li>
+                            <li>ส่วนลดคำนวณจากยอดรวมสินค้าโดยอัตโนมัติในตะกร้า</li>
+                            <li>ไม่สามารถใช้ร่วมกับโปรโมชั่นอื่นได้</li>
+                        </ul>
+                        <div class="promo-actions">
+                            <a href="#products" class="btn btn-primary">SHOP NOW &rarr;</a>
+                            <button type="button" class="btn btn-outline" id="promo-bundle-btn">จับคู่ 2 ชิ้นสุดคุ้ม (ลด 10%)</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo-wrap">
+                    <img src="images/logo.png" alt="CASUAL COMFORT">
+                    <div>
+                        <h3>CASUAL COMFORT</h3>
+                        <p class="tagline">WEAR IT, FEEL GOOD</p>
+                    </div>
+                </div>
+                <p class="footer-about">เสื้อผ้าแฟชั่นลำลองสไตล์มินิมอล สำหรับคนรุ่นใหม่วัย 18–30 ปี เรียบง่าย จับคู่ได้ง่าย ใส่สบายได้ทุกวัน</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>เมนูนำทาง</h4>
+                <ul>
+                    <li><a href="#home">หน้าหลัก</a></li>
+                    <li><a href="#features">จุดเด่นของเรา</a></li>
+                    <li><a href="#products">สินค้าทั้งหมด</a></li>
+                    <li><a href="#promotion">โปรโมชั่นพิเศษ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>ติดต่อเรา</h4>
+                <p>เปิดให้บริการทุกวัน 09:00 – 20:00 น.</p>
+                <p>Line Official: @casualcomfort</p>
+                <p>Email: hello@casualcomfort.co.th</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 CASUAL COMFORT. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= CART DRAWER ================= -->
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="ตะกร้าสินค้า">
+        <div class="drawer-header">
+            <h3>ตะกร้าสินค้าของคุณ</h3>
+            <button type="button" class="close-drawer" id="close-cart">&times;</button>
+        </div>
+
+        <div class="promo-status-banner" id="promo-status-banner">
+            เพิ่มสินค้าอีก 2 ชิ้น เพื่อรับส่วนลดทันที 10%!
+        </div>
+
+        <div class="cart-items" id="cart-items">
+            <p class="empty-msg">ยังไม่มีสินค้าในตะกร้า</p>
+        </div>
+
+        <div class="drawer-footer">
+            <div class="summary-row">
+                <span>จำนวนสินค้า</span>
+                <span id="summary-qty">0 ชิ้น</span>
+            </div>
+            <div class="summary-row">
+                <span>ยอดรวมสินค้า</span>
+                <span id="summary-subtotal">0 บาท</span>
+            </div>
+            <div class="summary-row discount-row" id="discount-row" style="display: none;">
+                <span>ส่วนลดโปรโมชั่น (10%)</span>
+                <span id="summary-discount">-0 บาท</span>
+            </div>
+            <div class="summary-row total-row">
+                <span>ยอดสุทธิ</span>
+                <span id="summary-total">0 บาท</span>
+            </div>
+            <button type="button" class="btn btn-primary btn-block" id="checkout-btn">ดำเนินการสั่งซื้อ</button>
+        </div>
+    </aside>
+
+    <!-- ================= ACCOUNT / INFO MODAL ================= -->
+    <div class="modal" id="info-modal">
+        <div class="modal-content">
+            <button type="button" class="modal-close" id="modal-close">&times;</button>
+            <img src="images/logo.png" alt="CASUAL COMFORT" class="modal-logo">
+            <h3 id="modal-title">บัญชีสมาชิก CASUAL COMFORT</h3>
+            <p id="modal-body">เข้าสู่ระบบเพื่อสะสมแต้มและติดตามสถานะคำสั่งซื้อของคุณ</p>
+            <form id="login-form" class="modal-form">
+                <input type="email" placeholder="อีเมลของคุณ" required>
+                <input type="password" placeholder="รหัสผ่าน" required>
+                <button type="submit" class="btn btn-primary btn-block">เข้าสู่ระบบ</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
